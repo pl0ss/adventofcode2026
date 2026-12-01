@@ -4,7 +4,7 @@ type IdCounts = Map<number, number>;
 type Frequency = "most" | "least";
 
 function main() {
-  const input = readFileSync("./input.txt", "utf-8");
+  const input = readFileSync("./day01/input.txt", "utf-8");
 
   const idCounts: IdCounts = countInputIds(input);
   // console.log(idCounts);
