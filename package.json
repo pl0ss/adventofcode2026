@@ -9,7 +9,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "day01": "tsx ./day01/script.ts",
-    "day02": "tsx ./day02/script.ts"
+    "day02": "tsx ./day02/script.ts",
+    "day03": "tsx ./day03/script.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
